@@ -1,6 +1,6 @@
 Hi, I'm Aman Karn 👋
 
-🎓 BEI Student (2nd Semester)  
+🎓 BEI Student (4th Semester)  
 💻 Learning Python, C, C++, OOP  
 🚀 Interested in Hackathons, Freelancing, and Building Projects  
 
@@ -22,19 +22,6 @@ Hi, I'm Aman Karn 👋
 - UI/UX basics
 
 ### 📫 Connect with me
-- LinkedIn: (your link)
+- LinkedIn: (https://www.linkedin.com/in/aman-karn-793375337)
 
-<!--
-**AmanKarn11/AmanKarn11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
